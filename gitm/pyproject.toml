@@ -1,0 +1,13 @@
+[project]
+name = "gitm"
+version = "0.1.0"
+description = "Interactive git commit with controlled timestamps"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+gitm = "gitm:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
